@@ -1,1 +1,1 @@
-Welcome to the ghyjk wiki!
+Welcome to the OldWangDiy wiki!
